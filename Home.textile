@@ -2,11 +2,15 @@ Welcome to the Zugfahrplan wiki!
 
 h1. 車站資料結構
 
+<序號UID>,<車站標籤>,<xy座標（相對>
+
 # 序號UID
 # 車站標籤
 # xy座標（相對）
 
 h1. 列車資料結構
+
+<序號UID>,<列車標籤>,<到站清單>
 
 # 序號UID
 # 列車標籤
@@ -30,7 +34,13 @@ h2. 初始化流程
 
 # 讀取參數檔
 # 讀取車站資料檔
+## 分析 stationData.ParseFromString()
+## 存入 m_Stations
 # 讀取列車資料檔
+## 分析 trainData.ParseFromString()
+## 存入 m_TrainData
 # 創造背景 CreateBackgroundScene()
 # 創造車站 CreateStationsByData()
+## 存入 m_TrainDisplay
 # 創造列車 CreateTrainsByData()
+
