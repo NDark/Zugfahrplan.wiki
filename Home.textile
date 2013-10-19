@@ -41,6 +41,7 @@ h2. 初始化流程
 ## 存入 m_TrainData
 # 創造背景 CreateBackgroundScene()
 # 創造車站 CreateStationsByData()
-## 存入 m_TrainDisplay
+## 存入 m_StationDisplay
 # 創造列車 CreateTrainsByData()
+## 存入 m_TrainDisplay
 
