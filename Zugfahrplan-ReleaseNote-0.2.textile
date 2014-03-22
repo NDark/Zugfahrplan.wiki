@@ -15,6 +15,8 @@ h2. 目前的版本功能如下
 # 顯示一個車站附近的列車（即將到站與離站）
 # 顯示指定車次列車。
 # 顯示目前全部列車。
+# 可以設定系統時間或指定時間。
+# 指定時間模式下可以用拖拉的來顯示各時間的列車位置。
 # 目前有西部幹線僅33車站。位置還須調整。
 # 目前有3列車分別是105,123,149車次。
 
@@ -29,6 +31,7 @@ h2. 未來發展
 h2. 遊玩方式
 
 # 請連結到 "http://kobayashi.gadgetapp.net/Zugfahrplan/Zugfahrplan.html":http://kobayashi.gadgetapp.net/Zugfahrplan/Zugfahrplan.html  ，在你的瀏覽器上安裝Unity Web Player (約1MB)。
+# 左上角有一些選項，切換之後記得按下Apply套用結果。
 
 h2. 聯絡方式及作者背景
 
