@@ -4,6 +4,10 @@ h1. 重要連結
 
 # 遊玩網址 "http://kobayashi.gadgetapp.net/Zugfahrplan/Zugfahrplan.html":http://kobayashi.gadgetapp.net/Zugfahrplan/Zugfahrplan.html 
 
+h1. ScreenShot
+
+!http://i.imgur.com/MVptzcu.jpg!
+
 h1. 備忘錄
 
 # 將參數檔存在網路上提供下載
