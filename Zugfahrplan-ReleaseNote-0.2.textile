@@ -28,7 +28,7 @@ h2. 未來發展
 
 h2. 遊玩方式
 
-# 請連結到 http://kobayashi.gadgetapp.net/Zugfahrplan/Zugfahrplan.html ，在你的瀏覽器上安裝Unity Web Player (約1MB)。
+# 請連結到 "http://kobayashi.gadgetapp.net/Zugfahrplan/Zugfahrplan.html":http://kobayashi.gadgetapp.net/Zugfahrplan/Zugfahrplan.html  ，在你的瀏覽器上安裝Unity Web Player (約1MB)。
 
 h2. 聯絡方式及作者背景
 
