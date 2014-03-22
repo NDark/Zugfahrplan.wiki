@@ -1,5 +1,9 @@
 Welcome to the Zugfahrplan wiki!
 
+h1. 重要連結
+
+# 遊玩網址 http://kobayashi.gadgetapp.net/Zugfahrplan/Zugfahrplan.html 
+
 h1. 備忘錄
 
 # 將參數檔存在網路上提供下載
@@ -60,3 +64,5 @@ h2. 更新列車位置 UpdateTrain
 # 更新顯示列車的物件位置
 
 h2. [[版本及更新|VersionAndUpdate]]
+
+# [[Zugfahrplan 列車地圖 v0.2|Zugfahrplan-ReleaseNote-0.2]]
