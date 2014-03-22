@@ -1,3 +1,3 @@
 h1. 版本與更新
 
-h2. [[Zugfarhplan 列車地圖 v0.2|Zugfarhplan-ReleaseNote-0.2]]
+h2. [[Zugfahrplan 列車地圖 v0.2|Zugfahrplan-ReleaseNote-0.2]]
