@@ -8,6 +8,8 @@ h2. 最新情報 v0.3.1
 
 # 無車的顯示(done)
 # parse import.txt 改預設為import (done)
+# 增加列車
+# 微調車站位置
 
 h2. 更新事項
 
