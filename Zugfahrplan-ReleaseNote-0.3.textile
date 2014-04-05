@@ -4,6 +4,11 @@ h1. Zugfahrplan 列車地圖 v0.3
 
 釋出日期: 20140329
 
+h2. 最新情報 v0.3.1
+
+# 無車的顯示(done)
+# parse import.txt 改預設為import (done)
+
 h2. 更新事項
 
 # 新增車種的圖片設定(自強號與莒光號)
