@@ -6,10 +6,11 @@ h1. Zugfahrplan 列車地圖 v0.3
 
 h2. 最新情報 v0.3.1
 
-# 無車的顯示(done)
-# parse import.txt 改預設為import (done)
+# 無車的顯示
+# parse import.txt 改預設為import 
 # 增加列車
 # 微調車站位置
+# 車站的類型,大站一定顯示,其他車站附近有車才要顯示車站.
 
 h2. 更新事項
 
