@@ -6,11 +6,11 @@ h1. 重要連結
 
 h1. ScreenShot
 
-!http://i.imgur.com/JpVoaWb.jpg!
+!http://i.imgur.com/unPAidV.jpg!
 
 h1. 備忘錄
 
-# 調整為ipad tall的比例
+# 調整為ipad tall的比例 (done)
 ## 清水0.47 -> 0.38 
 ## 桃園,0.63 不動
 ## 0.47-0.63 = -0.16 * 1.56
@@ -77,3 +77,4 @@ h2. [[版本及更新|VersionAndUpdate]]
 
 # [[Zugfahrplan 列車地圖 v0.2|Zugfahrplan-ReleaseNote-0.2]]
 # [[Zugfahrplan 列車地圖 v0.3|Zugfahrplan-ReleaseNote-0.3]]
+# [[Zugfahrplan 列車地圖 v0.4|Zugfahrplan-ReleaseNote-0.4]]
