@@ -6,7 +6,8 @@ h1. 重要連結
 
 h1. ScreenShot
 
-!http://i.imgur.com/unPAidV.jpg!
+!http://i.imgur.com/MtsFrWr.jpg!
+
 
 h1. 備忘錄
 
@@ -84,3 +85,4 @@ h2. [[版本及更新|VersionAndUpdate]]
 # [[Zugfahrplan 列車地圖 v0.2|Zugfahrplan-ReleaseNote-0.2]]
 # [[Zugfahrplan 列車地圖 v0.3|Zugfahrplan-ReleaseNote-0.3]]
 # [[Zugfahrplan 列車地圖 v0.4|Zugfahrplan-ReleaseNote-0.4]]
+# [[Zugfahrplan 列車地圖 v0.5|Zugfahrplan-ReleaseNote-0.5]]
