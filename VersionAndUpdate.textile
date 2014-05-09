@@ -1,3 +1,7 @@
 h1. 版本與更新
 
-h2. [[Zugfahrplan 列車地圖 v0.2|Zugfahrplan-ReleaseNote-0.2]]
+
+# [[Zugfahrplan 列車地圖 v0.2|Zugfahrplan-ReleaseNote-0.2]]
+# [[Zugfahrplan 列車地圖 v0.3|Zugfahrplan-ReleaseNote-0.3]]
+# [[Zugfahrplan 列車地圖 v0.4|Zugfahrplan-ReleaseNote-0.4]]
+# [[Zugfahrplan 列車地圖 v0.5|Zugfahrplan-ReleaseNote-0.5]]
