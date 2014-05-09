@@ -74,8 +74,3 @@ h2. 更新列車位置 UpdateTrain
 # 更新顯示列車的物件位置
 
 h2. [[版本及更新|VersionAndUpdate]]
-
-# [[Zugfahrplan 列車地圖 v0.2|Zugfahrplan-ReleaseNote-0.2]]
-# [[Zugfahrplan 列車地圖 v0.3|Zugfahrplan-ReleaseNote-0.3]]
-# [[Zugfahrplan 列車地圖 v0.4|Zugfahrplan-ReleaseNote-0.4]]
-# [[Zugfahrplan 列車地圖 v0.5|Zugfahrplan-ReleaseNote-0.5]]
